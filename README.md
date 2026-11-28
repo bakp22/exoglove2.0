@@ -14,6 +14,7 @@ firmware/            ESP-IDF project (ESP32-S3), open this folder in VS Code
 hardware/            schematics, PCB, BOM, datasheets
 mechanical/          CAD, molds, STLs
 docs/                Doxyfile, diagrams and images
+  notes/             learning notes: lab log, concepts, decisions
 ```
 
 ## Build and flash
@@ -42,6 +43,11 @@ cmake -S firmware/test -B firmware/test/build
 cmake --build firmware/test/build
 ctest --test-dir firmware/test/build --output-on-failure
 ```
+
+## Learning notes
+
+My lab log, concept notes and design decisions live in
+[docs/notes/](docs/notes/). Start with its README.
 
 ## Docs
 
