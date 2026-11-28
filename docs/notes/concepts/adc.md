@@ -40,8 +40,10 @@ adc_oneshot_read(adc, ch, &raw);   // 0 to 4095
 
 ## Gotchas
 
-- GPIO 46 gave no reading: it has no ADC.
-- GPIO 11 failed once WiFi started: it's ADC2. Moved to ADC1.
+- Palm sensor on GPIO 46 gave no reading: it has no ADC. Now on GPIO 10
+  (ADC1 channel 9).
+- Finger sensor on GPIO 11 failed once WiFi started: it's ADC2. Now on
+  GPIO 9 (ADC1 channel 8).
 - Raw values are not volts. Use the calibration API (`adc_cali_*`) for mV.
 
 ## Sources
